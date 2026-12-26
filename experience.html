@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="红楼雅集：红楼梦知识问答、金陵十二钗判词互动、人物性格测试、诗词欣赏、文化视频与留言，一起走进可参与的红楼世界。">
+  <title>红楼雅集 · 文化互动体验 | 大观红楼</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/experience.css">
+</head>
+<body class="inner" data-page="experience">
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="大观红楼首页">
+        <img src="images/logo.png" alt="大观红楼印章 Logo">
+        <span class="brand-text"><strong>大观红楼</strong><small>一梦千年 · 红楼文化数字展馆</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="character.html">人物群像</a></li>
+          <li><a href="garden.html">大观园</a></li>
+          <li><a href="poetry.html">红楼诗韵</a></li>
+          <li><a href="culture.html">雅俗风华</a></li>
+          <li><a class="active" href="experience.html">红楼雅集</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="music-btn" type="button" data-music-toggle aria-label="播放背景音乐" title="播放背景音乐">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navList"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero experience-hero">
+      <div class="page-hero-bg" style="background-image:url('images/garden/qinfangting.jpg')" aria-hidden="true"></div>
+      <div class="page-hero-inner">
+        <nav class="crumb" aria-label="面包屑"><a href="index.html">首页</a><span>/</span><span>红楼雅集</span></nav>
+        <span class="page-kicker">A Salon of Dreams · 互动雅集</span>
+        <h1>红楼雅集<br class="mobile-br"><span>·</span>文化互动体验</h1>
+        <p class="page-desc">读到这里，不妨入席。答几道红楼旧题，认一认判词里的故人，测一测你的性情，再留下一句自己的话。</p>
+        <div class="hero-index" aria-hidden="true"><span>入席</span><i></i><span>同游</span></div>
+      </div>
+    </section>
+
+    <section class="section--tight experience-intro">
+      <div class="wrap experience-intro-grid">
+        <div class="reveal">
+          <span class="kicker">Join the Salon · 入席</span>
+          <h2>一场可以<br>参与的梦</h2>
+          <p class="experience-intro-lead">不是旁观，而是与书中人同坐一席。每一次选择，都是你与《红楼梦》的一次私语。</p>
+        </div>
+        <div class="experience-intro-side reveal" style="--d:120ms">
+          <div class="experience-stats">
+            <div><strong>06</strong><span>道红楼知识</span></div>
+            <div><strong>08</strong><span>则判词寻人</span></div>
+            <div><strong>05</strong><span>题性格测试</span></div>
+            <div><strong>04</strong><span>首诗韵欣赏</span></div>
+          </div>
+          <div class="music-strip">
+            <button class="music-strip-btn" type="button" data-music-toggle aria-label="播放背景音乐">
+              <span class="music-disc" aria-hidden="true">♪</span>
+              <span class="music-strip-text"><strong>良宵引</strong><small>原创古琴氛围 · 点击聆听</small></span>
+              <span class="music-strip-state" data-music-state>播放</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-play" id="quiz">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">Two Games · 两局清欢</span>
+            <h2 class="section-title">答题识人，判词寻芳</h2>
+            <p class="section-sub">先答六道红楼知识，再从八则判词里认出故人。每一题都有即时解说。</p>
+          </div>
+          <span class="play-note">答错也无妨 · 重在相逢</span>
+        </div>
+
+        <div class="play-grid">
+          <article class="interactive-card quiz-card reveal" aria-labelledby="quizTitle">
+            <div class="card-head">
+              <div><span class="card-no">一</span><span class="kicker">Knowledge Quiz · 知识问答</span></div>
+              <span class="card-score" id="quizScore">0 分</span>
+            </div>
+            <h3 id="quizTitle">红楼知识六问</h3>
+            <span class="card-watermark" aria-hidden="true">问</span>
+            <div class="progress-line"><i id="quizBar"></i></div>
+            <div id="quizBody" aria-live="polite">
+              <p class="quiz-step" id="quizStep">第 1 / 6 题</p>
+              <h4 class="quiz-question" id="quizQuestion">正在备题……</h4>
+              <div class="quiz-options" id="quizOptions"></div>
+              <div class="quiz-feedback" id="quizFeedback"></div>
+              <div class="card-actions">
+                <button class="btn btn--solid btn--sm" type="button" id="quizNext" disabled>下一题</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="interactive-card riddle-card reveal" style="--d:120ms" aria-labelledby="riddleTitle">
+            <div class="card-head">
+              <div><span class="card-no">二</span><span class="kicker">Portrait Riddles · 判词寻人</span></div>
+              <span class="card-score" id="riddleScore">0 / 8</span>
+            </div>
+            <h3 id="riddleTitle">金陵十二钗 · 判词寻人</h3>
+            <span class="card-watermark" aria-hidden="true">钗</span>
+            <div class="progress-line"><i id="riddleBar"></i></div>
+            <div id="riddleBody" aria-live="polite">
+              <p class="quiz-step" id="riddleStep">第 1 / 8 则</p>
+              <blockquote class="riddle-clue" id="riddleClue">正在展卷……</blockquote>
+              <p class="riddle-ask">这则判词，写的是谁？</p>
+              <div class="riddle-options" id="riddleOptions"></div>
+              <div class="quiz-feedback" id="riddleFeedback"></div>
+              <div class="card-actions">
+                <button class="btn btn--solid btn--sm" type="button" id="riddleNext" disabled>下一则</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section personality-section" id="personality">
+      <div class="wrap personality-grid">
+        <div class="personality-copy reveal">
+          <span class="kicker">Which One Are You · 性情</span>
+          <h2>若入大观园，<br>你会是谁？</h2>
+          <p>五道情境题，没有标准答案。凭第一反应选择，看看你的性情更近潇湘、蘅芜、枕霞，还是秋爽。</p>
+          <div class="personality-tags" aria-hidden="true">
+            <span>潇湘妃子</span><span>蘅芜君</span><span>枕霞旧友</span><span>蕉下客</span>
+          </div>
+        </div>
+        <div class="personality-card reveal" style="--d:140ms" id="personalityCard" aria-live="polite">
+          <div class="personality-top">
+            <span id="personalityStep">第 1 / 5 题</span>
+            <span class="personality-dots" id="personalityDots" aria-hidden="true"></span>
+          </div>
+          <div id="personalityBody">
+            <h3 id="personalityQuestion">正在铺纸……</h3>
+            <div class="personality-options" id="personalityOptions"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-arts" id="arts">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">Poetry &amp; Moving Image · 诗与影</span>
+            <h2 class="section-title">诗心可听，旧梦可看</h2>
+            <p class="section-sub">四句诗，一段影像。让文字与画面带你回到大观园的春天。</p>
+          </div>
+          <span class="play-note">诗画相映 · 声影同游</span>
+        </div>
+
+        <div class="arts-grid">
+          <article class="poem-corner reveal" aria-labelledby="poemCornerTitle">
+            <div class="poem-corner-media">
+              <img id="poemImage" src="images/poetry/burial.jpg" alt="葬花吟诗意图">
+              <span class="poem-corner-seal" aria-hidden="true">诗</span>
+            </div>
+            <div class="poem-corner-body">
+              <span class="kicker">Poetry Corner · 诗韵一隅</span>
+              <h3 id="poemCornerTitle">葬花吟</h3>
+              <p class="poem-corner-line" id="poemLine">“花谢花飞花满天，红消香断有谁怜？”</p>
+              <p class="poem-corner-note" id="poemNote">黛玉以花自喻，写青春易逝、知音难觅。</p>
+              <div class="poem-corner-foot">
+                <span id="poemMeta">林黛玉 · 第二十七回</span>
+                <div class="poem-nav">
+                  <button type="button" id="poemPrev" aria-label="上一首">←</button>
+                  <span id="poemCount">1 / 4</span>
+                  <button type="button" id="poemNext" aria-label="下一首">→</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal" style="--d:140ms" aria-labelledby="videoTitle">
+            <div class="video-frame">
+              <video id="cultureVideo" controls preload="metadata" poster="../images/banner2.jpg" playsinline>
+                <source src="video/honglou-intro.mp4" type="video/mp4">
+                您的浏览器不支持 HTML5 视频播放。
+              </video>
+              <span class="video-label">文化短片 · 约 120 秒</span>
+            </div>
+            <div class="video-body">
+              <span class="kicker">Moving Image · 文化短片</span>
+              <h3 id="videoTitle">一梦入红楼</h3>
+              <p>从大观园的亭台水榭，到人物、诗词与器物，用一段影像重看这场千年旧梦。</p>
+              <p class="video-tip">建议开启声音 · 支持全屏观看</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section message-section" id="message">
+      <div class="wrap message-grid">
+        <div class="message-copy reveal">
+          <span class="kicker">Leave a Note · 留笺</span>
+          <h2>雅集将散，<br>留下一句话</h2>
+          <p>你可以写下此刻最想说的话：喜欢的人物、难忘的一回，或者你与《红楼梦》的初遇。留言仅保存在本机浏览器，不会上传。</p>
+          <ul class="message-notes">
+            <li><span>01</span>称呼请填二字以上，便于落款。</li>
+            <li><span>02</span>留言十字以上，让心意有处安放。</li>
+            <li><span>03</span>提交后会出现在右侧笺墙。</li>
+          </ul>
+        </div>
+
+        <div class="message-form-wrap reveal" style="--d:120ms">
+          <form class="message-form" id="messageForm" novalidate>
+            <div class="form-row">
+              <label for="visitorName">称呼 <em>*</em></label>
+              <input type="text" id="visitorName" name="name" maxlength="20" autocomplete="nickname" placeholder="如：潇湘客" required aria-describedby="nameError">
+              <span class="field-error" id="nameError" data-error-for="name"></span>
+            </div>
+            <div class="form-row">
+              <label for="visitorIdentity">身份</label>
+              <select id="visitorIdentity" name="identity">
+                <option value="读者">一位读者</option>
+                <option value="学生">在校学生</option>
+                <option value="红迷">红楼同好</option>
+                <option value="过客">偶然过客</option>
+              </select>
+            </div>
+            <fieldset class="form-row form-fieldset">
+              <legend>最想带走的关键词</legend>
+              <div class="keyword-options">
+                <label><input type="radio" name="keyword" value="诗" checked><span>诗</span></label>
+                <label><input type="radio" name="keyword" value="情"><span>情</span></label>
+                <label><input type="radio" name="keyword" value="梦"><span>梦</span></label>
+                <label><input type="radio" name="keyword" value="空"><span>空</span></label>
+              </div>
+            </fieldset>
+            <div class="form-row">
+              <label for="visitorMessage">留言 <em>*</em></label>
+              <textarea id="visitorMessage" name="message" rows="5" maxlength="300" placeholder="写下你与红楼的一点因缘……" required aria-describedby="messageError"></textarea>
+              <div class="field-foot"><span class="field-error" id="messageError" data-error-for="message"></span><span id="messageCount">0 / 300</span></div>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" id="visitorAgree" name="agree">
+              <span>我愿意让这条留言留在本机笺墙中。</span>
+            </label>
+            <span class="field-error" id="agreeError" data-error-for="agree"></span>
+            <div class="form-actions">
+              <button class="btn btn--solid" type="submit">投笺入梦 <i aria-hidden="true">→</i></button>
+              <span class="form-status" id="formStatus" role="status"></span>
+            </div>
+          </form>
+
+          <div class="message-wall">
+            <div class="message-wall-head"><span>笺墙</span><small>本机留言</small></div>
+            <div id="messageWall" class="message-wall-list" aria-live="polite">
+              <p class="wall-empty" id="wallEmpty">雅集初开，虚席待君。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-close">
+      <div class="wrap reveal">
+        <span class="kicker">The End Is Another Beginning · 余音</span>
+        <blockquote>“假作真时真亦假，无为有处有还无。”</blockquote>
+        <p>一梦将醒，园门未闭。愿你带走的不只是几道题目的答案，还有一点读诗的耐心、看人的体贴。</p>
+        <div class="close-links"><a class="btn btn--outline" href="index.html">重回展馆</a><a class="btn btn--solid" href="character.html">再访群芳</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <div class="footer-brand"><img src="images/logo.png" alt="大观红楼印章"><div><div class="footer-name">大观红楼</div><div class="footer-en">A Dream of Millennia</div></div></div>
+          <p class="footer-desc">一梦千年·红楼文化数字展馆。以数字媒介重访《红楼梦》的文学世界，让古典人物、园林、诗词与生活美学在当代重新被看见。</p>
+        </div>
+        <div><h3 class="footer-title">展馆导览</h3><ul class="footer-links"><li><a href="character.html">人物群像</a></li><li><a href="garden.html">梦游大观园</a></li><li><a href="poetry.html">红楼诗韵</a></li><li><a href="culture.html">雅俗风华</a></li><li><a href="experience.html">红楼雅集</a></li></ul></div>
+        <div><h3 class="footer-title">制作信息</h3><p class="footer-info">制作人员：<strong>张嘉翊</strong><br>学校：成都文理学院<br>专业：计算机科学与技术<br>课程：Web前端开发技术</p></div>
+        <div><h3 class="footer-title">联系与说明</h3><p class="footer-info">联系方式：<span class="footer-contact">18090752090</span><br>本网站为中国传统文化主题课程设计作品，主要用于古典文学文化传播与学习交流。</p></div>
+      </div>
+      <div class="footer-bottom"><p>© <span data-year>2026</span> 大观红楼 · 一梦千年　保留所有权利</p><p>网站部分视觉素材由 AI 辅助创作，原著文学内容以《红楼梦》为依据。</p></div>
+    </div>
+    <audio id="bgMusic" loop preload="none"><source src="audio/background.mp3" type="audio/mpeg">您的浏览器不支持音频播放。</audio>
+  </footer>
+
+  <button class="back-top" type="button" id="backTop" aria-label="返回顶部">↑</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片预览">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">×</button>
+    <figure><img src="" alt="图片预览"><figcaption></figcaption></figure>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/experience.js"></script>
+</body>
+</html>

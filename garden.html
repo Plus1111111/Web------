@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="梦游大观园：以古典园林地图游历怡红院、潇湘馆、蘅芜苑、秋爽斋、栊翠庵、稻香村、凹晶馆、沁芳亭、滴翠亭九处红楼场景。">
+  <title>梦游大观园 · 一园藏尽红楼梦 | 大观红楼</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/garden.css">
+</head>
+<body class="inner" data-page="garden">
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="大观红楼首页">
+        <img src="images/logo.png" alt="大观红楼印章 Logo">
+        <span class="brand-text"><strong>大观红楼</strong><small>一梦千年 · 红楼文化数字展馆</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="character.html">人物群像</a></li>
+          <li><a class="active" href="garden.html">大观园</a></li>
+          <li><a href="poetry.html">红楼诗韵</a></li>
+          <li><a href="culture.html">雅俗风华</a></li>
+          <li><a href="experience.html">红楼雅集</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="music-btn" type="button" data-music-toggle aria-label="播放背景音乐" title="播放背景音乐">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navList"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero garden-hero">
+      <div class="page-hero-bg" style="background-image:url('images/garden/yihongyuan.jpg')" aria-hidden="true"></div>
+      <div class="page-hero-inner">
+        <nav class="crumb" aria-label="面包屑"><a href="index.html">首页</a><span>/</span><span>大观园</span></nav>
+        <span class="page-kicker">A Garden of Dreams · 园记</span>
+        <h1>梦游大观园<br class="mobile-br"><span>·</span>一园藏尽红楼梦</h1>
+        <p class="page-desc">“衔山抱水建来精，多少工夫筑始成。”九处院落，一脉沁芳水，收尽红楼女儿的青春、诗酒与命运。请随图入园，逐景而行。</p>
+        <div class="hero-index" aria-hidden="true"><span>九景</span><i></i><span>一园</span></div>
+      </div>
+    </section>
+
+    <section class="section--tight garden-intro">
+      <div class="wrap garden-intro-grid">
+        <div class="garden-intro-title reveal">
+          <span class="kicker">Grand View Garden · 大观园</span>
+          <h2>一座园子，<br>半部青春史</h2>
+        </div>
+        <div class="garden-intro-text reveal" style="--d:100ms">
+          <p>大观园为元春省亲而建，却意外成为宝玉与诸姐妹的青春王国。园中一山一水、一亭一院，都不是单纯的布景：潇湘馆的竹是黛玉的风骨，蘅芜苑的草是宝钗的克制，稻香村的田是李纨的守拙。</p>
+          <p>本页以手绘园林图为引，串联九处经典场景。点击图上朱标，或展读下方景卡，看建筑如何参与人物命运。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section garden-map-section" id="map">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">Garden Map · 按图游园</span>
+            <h2 class="section-title">一图九景，移步换境</h2>
+            <p class="section-sub">点击图中朱色标记，右侧展读该处景物、居者与原著章回。</p>
+          </div>
+          <p class="map-hint"><span class="map-hint-dot"></span> 朱标可点 · 共九处</p>
+        </div>
+
+        <div class="garden-explorer">
+          <div class="map-frame reveal" aria-label="大观园手绘导览图">
+            <img src="images/garden/map.jpg" alt="大观园手绘园林导览图，标注怡红院、潇湘馆等九处场景" loading="lazy">
+          <button class="scene-marker" type="button" data-scene="yihongyuan" style="--x:16.9%;--y:25.0%" aria-label="查看怡红院">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">01</span>
+            <span class="marker-label">怡红院</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="xiaoxiangguan" style="--x:29.4%;--y:60.0%" aria-label="查看潇湘馆">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">02</span>
+            <span class="marker-label">潇湘馆</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="hengwuyuan" style="--x:55.0%;--y:22.5%" aria-label="查看蘅芜苑">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">03</span>
+            <span class="marker-label">蘅芜苑</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="qiushuangzhai" style="--x:74.4%;--y:29.0%" aria-label="查看秋爽斋">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">04</span>
+            <span class="marker-label">秋爽斋</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="longcui-an" style="--x:85.0%;--y:61.0%" aria-label="查看栊翠庵">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">05</span>
+            <span class="marker-label">栊翠庵</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="daoxiangcun" style="--x:13.8%;--y:76.0%" aria-label="查看稻香村">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">06</span>
+            <span class="marker-label">稻香村</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="aojingguan" style="--x:45.0%;--y:79.0%" aria-label="查看凹晶馆">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">07</span>
+            <span class="marker-label">凹晶馆</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="qinfangting" style="--x:55.3%;--y:54.0%" aria-label="查看沁芳亭">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">08</span>
+            <span class="marker-label">沁芳亭</span>
+          </button>
+          <button class="scene-marker" type="button" data-scene="dicuiting" style="--x:67.5%;--y:70.0%" aria-label="查看滴翠亭">
+            <span class="marker-ring" aria-hidden="true"></span>
+            <span class="marker-no">09</span>
+            <span class="marker-label">滴翠亭</span>
+          </button>
+            <div class="map-caption"><span>大观园图 · 手绘示意</span><span>非按实际比例</span></div>
+          </div>
+
+          <aside class="scene-panel reveal" style="--d:140ms" aria-live="polite">
+            <div class="scene-panel-media">
+              <img id="sceneImg" src="images/garden/yihongyuan.jpg" alt="怡红院园林场景">
+              <span class="scene-panel-no" id="sceneNo">01</span>
+              <span class="scene-panel-resident" id="sceneResident">贾宝玉</span>
+            </div>
+            <div class="scene-panel-body">
+              <span class="kicker">Scene 01 · 园中九景</span>
+              <h2 id="sceneName">怡红院</h2>
+              <p class="scene-en" id="sceneEn">Yihong Court</p>
+              <p class="scene-type" id="sceneType">朱栏碧瓦 · 海棠芭蕉</p>
+              <p class="scene-desc" id="sceneDesc">怡红院是贾宝玉的居所，院中芭蕉与西府海棠对植，故匾额题作“怡红快绿”。房内以雕空玲珑木板隔断，陈设繁丽，丫鬟们往来其间，是《红楼梦》中最有烟火气的所在。</p>
+              <blockquote id="sceneQuote">“绕堤柳借三篙翠，隔岸花分一脉香。”</blockquote>
+              <div class="scene-panel-foot">
+                <span id="sceneChapter">原著 · 第十七至十八回、第二十三回</span>
+                <button class="text-link" type="button" id="sceneOpen">展读此景 <i aria-hidden="true">→</i></button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section garden-gallery" id="scenes">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">Nine Scenes · 景致九章</span>
+            <h2 class="section-title">一院一性，一景一命</h2>
+            <p class="section-sub">九处场景，九种气质。点击景卡，展读完整场景与人物故事。</p>
+          </div>
+          <span class="garden-count">九景 · 九章</span>
+        </div>
+        <div class="garden-grid">
+          <article class="garden-card reveal" style="--d:0ms">
+            <button class="garden-card-btn" type="button" data-scene="yihongyuan" aria-label="展读怡红院">
+              <div class="garden-card-media">
+                <img src="images/garden/yihongyuan.jpg" alt="怡红院园林场景" loading="lazy">
+                <span class="garden-card-no">01</span>
+                <span class="garden-card-resident">贾宝玉</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>怡红院</h3><span>Yihong Court</span></div>
+                <p class="garden-card-type">朱栏碧瓦 · 海棠芭蕉</p>
+                <p class="garden-card-line">海棠与芭蕉相映，是宝玉的温柔乡，也是全书最暖的一盏灯。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:80ms">
+            <button class="garden-card-btn" type="button" data-scene="xiaoxiangguan" aria-label="展读潇湘馆">
+              <div class="garden-card-media">
+                <img src="images/garden/xiaoxiangguan.jpg" alt="潇湘馆园林场景" loading="lazy">
+                <span class="garden-card-no">02</span>
+                <span class="garden-card-resident">林黛玉</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>潇湘馆</h3><span>Bamboo Lodge</span></div>
+                <p class="garden-card-type">千竿翠竹 · 梨花芭蕉</p>
+                <p class="garden-card-line">千百竿翠竹掩映，雨打竹梢，是黛玉的清冷与诗心。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:160ms">
+            <button class="garden-card-btn" type="button" data-scene="hengwuyuan" aria-label="展读蘅芜苑">
+              <div class="garden-card-media">
+                <img src="images/garden/hengwuyuan.jpg" alt="蘅芜苑园林场景" loading="lazy">
+                <span class="garden-card-no">03</span>
+                <span class="garden-card-resident">薛宝钗</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>蘅芜苑</h3><span>Alpinia Garden</span></div>
+                <p class="garden-card-type">香草藤蔓 · 冷绿清芬</p>
+                <p class="garden-card-line">不种花，只种香草，蘅芜苑的克制与清冷，恰似宝钗。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:0ms">
+            <button class="garden-card-btn" type="button" data-scene="qiushuangzhai" aria-label="展读秋爽斋">
+              <div class="garden-card-media">
+                <img src="images/garden/qiushuangzhai.jpg" alt="秋爽斋园林场景" loading="lazy">
+                <span class="garden-card-no">04</span>
+                <span class="garden-card-resident">贾探春</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>秋爽斋</h3><span>Autumn Studio</span></div>
+                <p class="garden-card-type">阔朗三间 · 梧桐芭蕉</p>
+                <p class="garden-card-line">三间屋子不曾隔断，梧桐芭蕉，写尽探春的阔朗与志气。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:80ms">
+            <button class="garden-card-btn" type="button" data-scene="longcui-an" aria-label="展读栊翠庵">
+              <div class="garden-card-media">
+                <img src="images/garden/longcui-an.jpg" alt="栊翠庵园林场景" loading="lazy">
+                <span class="garden-card-no">05</span>
+                <span class="garden-card-resident">妙玉</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>栊翠庵</h3><span>Green Lattice Hermitage</span></div>
+                <p class="garden-card-type">红梅映雪 · 禅房茶烟</p>
+                <p class="garden-card-line">红梅映着雪色，茶烟绕着禅房，妙玉的孤高在此。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:160ms">
+            <button class="garden-card-btn" type="button" data-scene="daoxiangcun" aria-label="展读稻香村">
+              <div class="garden-card-media">
+                <img src="images/garden/daoxiangcun.jpg" alt="稻香村园林场景" loading="lazy">
+                <span class="garden-card-no">06</span>
+                <span class="garden-card-resident">李纨</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>稻香村</h3><span>Paddy Village</span></div>
+                <p class="garden-card-type">茅屋菜畦 · 杏花田园</p>
+                <p class="garden-card-line">茅屋、菜畦、杏花，一座人为的田庄，安放李纨的守拙。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:0ms">
+            <button class="garden-card-btn" type="button" data-scene="aojingguan" aria-label="展读凹晶馆">
+              <div class="garden-card-media">
+                <img src="images/garden/aojingguan.jpg" alt="凹晶馆园林场景" loading="lazy">
+                <span class="garden-card-no">07</span>
+                <span class="garden-card-resident">黛玉 · 湘云</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>凹晶馆</h3><span>Concave Crystal Hall</span></div>
+                <p class="garden-card-type">临水低馆 · 月夜联诗</p>
+                <p class="garden-card-line">中秋月冷，两个寄居的少女在水边联诗，写下最凄清的一联。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:80ms">
+            <button class="garden-card-btn" type="button" data-scene="qinfangting" aria-label="展读沁芳亭">
+              <div class="garden-card-media">
+                <img src="images/garden/qinfangting.jpg" alt="沁芳亭园林场景" loading="lazy">
+                <span class="garden-card-no">08</span>
+                <span class="garden-card-resident">众人游园</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>沁芳亭</h3><span>Qinfang Pavilion</span></div>
+                <p class="garden-card-type">一桥一亭 · 全园枢纽</p>
+                <p class="garden-card-line">沁芳闸水穿桥而过，一亭系住全园的水脉与人来人往。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+          <article class="garden-card reveal" style="--d:160ms">
+            <button class="garden-card-btn" type="button" data-scene="dicuiting" aria-label="展读滴翠亭">
+              <div class="garden-card-media">
+                <img src="images/garden/dicuiting.jpg" alt="滴翠亭园林场景" loading="lazy">
+                <span class="garden-card-no">09</span>
+                <span class="garden-card-resident">宝钗扑蝶</span>
+              </div>
+              <div class="garden-card-body">
+                <div class="garden-card-head"><h3>滴翠亭</h3><span>Dicui Pavilion</span></div>
+                <p class="garden-card-type">临水小亭 · 杨叶穿风</p>
+                <p class="garden-card-line">宝钗扑蝶至此，听见小红私语，一念之间见出人情冷暖。</p>
+                <span class="garden-card-more">展读此景 <i aria-hidden="true">→</i></span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section garden-route-section">
+      <div class="wrap garden-route-grid">
+        <div class="route-intro reveal">
+          <span class="kicker">A Promenade · 游园次序</span>
+          <h2 class="section-title">照水而行，<br>由暖入冷</h2>
+          <p>若从沁芳亭出发，先入怡红院的暖，再经潇湘馆的冷，过秋爽斋的阔、蘅芜苑的静，最终到凹晶馆的月。一条游线，也是一条由盛转衰的叙事线。</p>
+          <span class="route-note">游线为阅读建议，非原著固定次序</span>
+        </div>
+        <ol class="route-list reveal" style="--d:120ms">
+            <li><span class="route-no">01</span><div><strong>怡红院</strong><p>海棠与芭蕉相映，是宝玉的温柔乡，也是全书最暖的一盏灯。</p></div></li>
+            <li><span class="route-no">02</span><div><strong>潇湘馆</strong><p>千百竿翠竹掩映，雨打竹梢，是黛玉的清冷与诗心。</p></div></li>
+            <li><span class="route-no">03</span><div><strong>蘅芜苑</strong><p>不种花，只种香草，蘅芜苑的克制与清冷，恰似宝钗。</p></div></li>
+            <li><span class="route-no">04</span><div><strong>秋爽斋</strong><p>三间屋子不曾隔断，梧桐芭蕉，写尽探春的阔朗与志气。</p></div></li>
+            <li><span class="route-no">05</span><div><strong>栊翠庵</strong><p>红梅映着雪色，茶烟绕着禅房，妙玉的孤高在此。</p></div></li>
+            <li><span class="route-no">06</span><div><strong>稻香村</strong><p>茅屋、菜畦、杏花，一座人为的田庄，安放李纨的守拙。</p></div></li>
+            <li><span class="route-no">07</span><div><strong>凹晶馆</strong><p>中秋月冷，两个寄居的少女在水边联诗，写下最凄清的一联。</p></div></li>
+            <li><span class="route-no">08</span><div><strong>沁芳亭</strong><p>沁芳闸水穿桥而过，一亭系住全园的水脉与人来人往。</p></div></li>
+            <li><span class="route-no">09</span><div><strong>滴翠亭</strong><p>宝钗扑蝶至此，听见小红私语，一念之间见出人情冷暖。</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section garden-poetics">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">The Art of Garden · 造园三昧</span>
+          <h2 class="section-title">借景、框景、移步换景</h2>
+          <p class="section-sub">大观园的美，不只在建筑，更在视线、路径与时间的经营。</p>
+        </div>
+        <div class="poetics-grid">
+          <article class="poetic-card reveal"><span>壹</span><h3>借景</h3><p>凹晶馆借一泓秋水与一轮冷月，把园外的天光纳入园内。景不在大，而在所借之境是否入心。</p></article>
+          <article class="poetic-card reveal" style="--d:80ms"><span>贰</span><h3>框景</h3><p>月洞门、花窗、游廊，把远山近水裁成一幅幅画。人走过，画也跟着换，园子因此有了呼吸。</p></article>
+          <article class="poetic-card reveal" style="--d:160ms"><span>叁</span><h3>移步换景</h3><p>从怡红院的热闹到潇湘馆的清幽，不过数十步。空间的开合收放，暗合人物命运的起落。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="garden-quote">
+      <div class="wrap">
+        <span class="seal-mark" aria-hidden="true">园</span>
+        <p>“天上人间诸景备，芳园应锡大观名。”</p>
+        <span>《红楼梦》第十八回 · 元春题大观园</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <div class="footer-brand"><img src="images/logo.png" alt="大观红楼印章"><div><div class="footer-name">大观红楼</div><div class="footer-en">A Dream of Millennia</div></div></div>
+          <p class="footer-desc">一梦千年·红楼文化数字展馆。以数字媒介重访《红楼梦》的文学世界，让古典人物、园林、诗词与生活美学在当代重新被看见。</p>
+        </div>
+        <div><h3 class="footer-title">展馆导览</h3><ul class="footer-links"><li><a href="character.html">人物群像</a></li><li><a href="garden.html">梦游大观园</a></li><li><a href="poetry.html">红楼诗韵</a></li><li><a href="culture.html">雅俗风华</a></li><li><a href="experience.html">红楼雅集</a></li></ul></div>
+        <div><h3 class="footer-title">制作信息</h3><p class="footer-info">制作人员：<strong>张嘉翊</strong><br>学校：成都文理学院<br>专业：计算机科学与技术<br>课程：Web前端开发技术</p></div>
+        <div><h3 class="footer-title">联系与说明</h3><p class="footer-info">联系方式：<span class="footer-contact">18090752090</span><br>本网站为中国传统文化主题课程设计作品，主要用于古典文学文化传播与学习交流。</p></div>
+      </div>
+      <div class="footer-bottom"><p>© <span data-year>2026</span> 大观红楼 · 一梦千年　保留所有权利</p><p>网站部分视觉素材由 AI 辅助创作，原著文学内容以《红楼梦》为依据。</p></div>
+    </div>
+    <audio id="bgMusic" loop preload="none"><source src="audio/background.mp3" type="audio/mpeg">您的浏览器不支持音频播放。</audio>
+  </footer>
+
+  <button class="back-top" type="button" id="backTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <div class="scene-modal" id="sceneModal" role="dialog" aria-modal="true" aria-labelledby="modalSceneName" aria-hidden="true">
+    <div class="scene-modal-backdrop" data-scene-close></div>
+    <div class="scene-modal-panel" role="document">
+      <button class="scene-modal-close" type="button" data-scene-close aria-label="关闭场景详情">×</button>
+      <div class="scene-modal-media">
+        <img id="modalSceneImg" src="" alt="园林场景预览">
+        <span class="scene-modal-no" id="modalSceneNo"></span>
+      </div>
+      <div class="scene-modal-content">
+        <span class="kicker" id="modalSceneKicker">Scene · 大观园</span>
+        <h2 id="modalSceneName"></h2>
+        <p class="scene-en" id="modalSceneEn"></p>
+        <p class="scene-type" id="modalSceneType"></p>
+        <p class="scene-desc" id="modalSceneDesc"></p>
+        <p class="scene-desc" id="modalSceneExtra"></p>
+        <blockquote id="modalSceneQuote"></blockquote>
+        <p class="scene-chapter" id="modalSceneChapter"></p>
+        <div class="scene-modal-nav">
+          <button type="button" id="scenePrev">← 上一景</button>
+          <span id="sceneCount"></span>
+          <button type="button" id="sceneNext">下一景 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>window.GARDEN_DATA = [{"id": "yihongyuan", "no": "01", "name": "怡红院", "en": "Yihong Court", "resident": "贾宝玉", "type": "朱栏碧瓦 · 海棠芭蕉", "chapter": "第十七至十八回、第二十三回", "quote": "绕堤柳借三篙翠，隔岸花分一脉香。", "card": "海棠与芭蕉相映，是宝玉的温柔乡，也是全书最暖的一盏灯。", "desc": "怡红院是贾宝玉的居所，院中芭蕉与西府海棠对植，故匾额题作“怡红快绿”。房内以雕空玲珑木板隔断，陈设繁丽，丫鬟们往来其间，是《红楼梦》中最有烟火气的所在。", "extra": "第二十三回宝玉与众姐妹奉元妃之命入住大观园，怡红院从此成为青春与诗意的中心；也正因这处温柔乡，宝玉“富贵闲人”的命运才更显苍凉。", "x": 16.9, "y": 25.0}, {"id": "xiaoxiangguan", "no": "02", "name": "潇湘馆", "en": "Bamboo Lodge", "resident": "林黛玉", "type": "千竿翠竹 · 梨花芭蕉", "chapter": "第十七至十八回、第二十三回", "quote": "竿竿青欲滴，个个绿生凉。", "card": "千百竿翠竹掩映，雨打竹梢，是黛玉的清冷与诗心。", "desc": "潇湘馆以千百竿翠竹取胜，院中清幽，梨花与芭蕉点缀。黛玉入住后，这里成为她读书、写诗、葬花、垂泪的地方。竹影、雨声、药香与诗稿，共同构成了潇湘妃子的精神世界。", "extra": "“潇湘”二字既指湘水，也暗合娥皇、女英泪洒斑竹的传说，为黛玉“还泪”的命运埋下伏笔。", "x": 29.4, "y": 60.0}, {"id": "hengwuyuan", "no": "03", "name": "蘅芜苑", "en": "Alpinia Garden", "resident": "薛宝钗", "type": "香草藤蔓 · 冷绿清芬", "chapter": "第十七至十八回、第四十回", "quote": "软衬三春草，柔拖一缕香。", "card": "不种花，只种香草，蘅芜苑的克制与清冷，恰似宝钗。", "desc": "蘅芜苑内不见花木，唯有杜蘅、萝薜、青芷等香草牵藤引蔓，垂檐绕柱。宝钗住此后，室内陈设极简，“雪洞一般”，与院中冷绿相映，显出她端方自持的性情。", "extra": "贾母游园时曾嫌宝钗房中过于素净，这段描写既写宝钗的节俭，也写她以“理”自持、收敛情感的生存方式。", "x": 55.0, "y": 22.5}, {"id": "qiushuangzhai", "no": "04", "name": "秋爽斋", "en": "Autumn Studio", "resident": "贾探春", "type": "阔朗三间 · 梧桐芭蕉", "chapter": "第二十三回、第四十回", "quote": "烟霞闲骨格，泉石野生涯。", "card": "三间屋子不曾隔断，梧桐芭蕉，写尽探春的阔朗与志气。", "desc": "秋爽斋三间屋子并不隔断，当地放着一张花梨大理石大案，案上磊着各家法帖、宝砚与笔筒，窗外梧桐与芭蕉清影摇动。探春在此结社、理家，显出不让须眉的胸襟与才干。", "extra": "探春发起海棠诗社，又在大观园抄检中当众维护自己的尊严。秋爽斋的开阔，正是她性格的空间写照。", "x": 74.4, "y": 29.0}, {"id": "longcui-an", "no": "05", "name": "栊翠庵", "en": "Green Lattice Hermitage", "resident": "妙玉", "type": "红梅映雪 · 禅房茶烟", "chapter": "第十七至十八回、第四十一回、第四十九至五十回", "quote": "不求大士瓶中露，为乞嫦娥槛外梅。", "card": "红梅映着雪色，茶烟绕着禅房，妙玉的孤高在此。", "desc": "栊翠庵是妙玉带发修行之处，院中红梅最盛。第四十一回贾母等人来此品茶，妙玉以旧年蠲的雨水、梅花上的雪水烹茶，茶器与用水都极讲究，映出她“槛外人”的孤高与洁癖。", "extra": "第四十九至五十回，宝玉雪中往栊翠庵乞红梅，写下“不求大士瓶中露，为乞嫦娥槛外梅”，是全书最清艳的一笔。", "x": 85.0, "y": 61.0}, {"id": "daoxiangcun", "no": "06", "name": "稻香村", "en": "Paddy Village", "resident": "李纨", "type": "茅屋菜畦 · 杏花田园", "chapter": "第十七至十八回、第二十三回", "quote": "杏帘招客饮，在望有山庄。", "card": "茅屋、菜畦、杏花，一座人为的田庄，安放李纨的守拙。", "desc": "稻香村是园中唯一以田园野趣取胜的景致：黄泥矮墙、茅屋草顶、菜畦分畦、杏花如霞。李纨青春守寡，携子贾兰在此居住，自号“稻香老农”，以朴素无争的姿态守住自己的位置。", "extra": "宝玉曾嫌稻香村“分明见得人力穿凿扭捏而成”，这句批评也透出曹雪芹对“自然”与“人工”的审美态度。", "x": 13.8, "y": 76.0}, {"id": "aojingguan", "no": "07", "name": "凹晶馆", "en": "Concave Crystal Hall", "resident": "黛玉 · 湘云", "type": "临水低馆 · 月夜联诗", "chapter": "第七十六回", "quote": "寒塘渡鹤影，冷月葬花魂。", "card": "中秋月冷，两个寄居的少女在水边联诗，写下最凄清的一联。", "desc": "凹晶馆地势低洼，临水而建，与凸碧山庄一高一低相对。第七十六回中秋之夜，黛玉与湘云远离宴席，在此联诗，吟出“寒塘渡鹤影，冷月葬花魂”，将大观园盛极而衰的凉意推到极处。", "extra": "这一回之后，园中姐妹风流云散，凹晶馆的冷月成为全书由盛转衰的清晰界碑。", "x": 45.0, "y": 79.0}, {"id": "qinfangting", "no": "08", "name": "沁芳亭", "en": "Qinfang Pavilion", "resident": "众人游园", "type": "一桥一亭 · 全园枢纽", "chapter": "第十七至十八回", "quote": "绕堤柳借三篙翠，隔岸花分一脉香。", "card": "沁芳闸水穿桥而过，一亭系住全园的水脉与人来人往。", "desc": "沁芳亭建于沁芳闸上，是园中水系的枢纽。宝玉为亭题联“绕堤柳借三篙翠，隔岸花分一脉香”，元春省亲时赐名“沁芳”。这里也是众人游园、宴饮、送别的必经之地。", "extra": "“沁芳”既是水名，也是园中青春气息的象征；后来花瓣随水流逝，正应了“花落水流红”的谶语。", "x": 55.3, "y": 54.0}, {"id": "dicuiting", "no": "09", "name": "滴翠亭", "en": "Dicui Pavilion", "resident": "宝钗扑蝶", "type": "临水小亭 · 杨叶穿风", "chapter": "第二十七回", "quote": "一双蝴蝶忽起忽落，来来往往，将欲过河去了。", "card": "宝钗扑蝶至此，听见小红私语，一念之间见出人情冷暖。", "desc": "滴翠亭临水而建，四周柳枝拂水。第二十七回宝钗追扑一双玉色蝴蝶，一路来到亭上，无意听见小红与坠儿私语，便以“金蝉脱壳”之法避开嫌疑。这一回把宝钗的机敏与世故写得极细。", "extra": "“扑蝶”是宝钗少见的少女情态，而随后的“脱壳”又立刻回到人情世故，正是曹雪芹写人的层次。", "x": 67.5, "y": 70.0}];</script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

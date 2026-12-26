@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="大观红楼人物群像：贾宝玉、林黛玉、薛宝钗、王熙凤等十二位人物小传、关系图谱与金陵十二钗专题。">
+  <title>红楼人物 · 群芳谱 | 大观红楼</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/character.css">
+</head>
+<body class="inner" data-page="character">
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="大观红楼首页">
+        <img src="images/logo.png" alt="大观红楼印章 Logo">
+        <span class="brand-text"><strong>大观红楼</strong><small>一梦千年 · 红楼文化数字展馆</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">首页</a></li>
+          <li><a class="active" href="character.html">人物群像</a></li>
+          <li><a href="garden.html">大观园</a></li>
+          <li><a href="poetry.html">红楼诗韵</a></li>
+          <li><a href="culture.html">雅俗风华</a></li>
+          <li><a href="experience.html">红楼雅集</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="music-btn" type="button" data-music-toggle aria-label="播放背景音乐" title="播放背景音乐">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navList"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 页头 -->
+    <section class="page-hero char-hero">
+      <div class="page-hero-bg" style="background-image:url('images/garden/xiaoxiangguan.jpg')" aria-hidden="true"></div>
+      <div class="page-hero-inner">
+        <nav class="crumb" aria-label="面包屑"><a href="index.html">首页</a><span>/</span><span>人物群像</span></nav>
+        <span class="page-kicker">Characters of the Red Chamber</span>
+        <h1>红楼人物<br class="mobile-br"><span>·</span>群芳谱</h1>
+        <p class="page-desc">“女儿是水做的骨肉。”十二位人物，十二种性情，十二段被时代与命运牵引的人生。点击画像，听他们各自说完未尽的话。</p>
+        <div class="hero-index" aria-hidden="true"><span>十二</span><i></i><span>群芳</span></div>
+      </div>
+    </section>
+
+    <!-- 群芳导语 -->
+    <section class="char-intro section--tight">
+      <div class="wrap char-intro-grid">
+        <p class="char-quote reveal">“满纸荒唐言，一把辛酸泪。<br>都云作者痴，谁解其中味？”</p>
+        <div class="char-intro-note reveal" style="--d:120ms">
+          <span class="kicker">A Gallery of Figures · 群像</span>
+          <p>曹雪芹写人，不写“好人”与“坏人”，只写人在处境中的选择。黛玉的尖刻里有自尊，宝钗的周全里有克制，凤姐的狠辣里有才干。读懂了人物，也就读懂了红楼。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 人物卡片 -->
+    <section class="section char-gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">Twelve Portraits · 十二人</span>
+            <h2 class="section-title">眉眼之间，各有前缘</h2>
+            <p class="section-sub">依原著通行本整理身份、性情与结局，点击任意人物，展读完整小传。</p>
+          </div>
+          <div class="char-filters" role="group" aria-label="筛选人物">
+            <button type="button" class="is-active" data-filter="all">全部</button>
+            <button type="button" data-filter="jia">贾府主位</button>
+            <button type="button" data-filter="twelve">十二钗</button>
+          </div>
+        </div>
+        <div class="char-grid" id="charGrid">
+          <article class="char-card reveal" data-id="baoyu" data-group="jia" tabindex="0" role="button" aria-label="查看贾宝玉人物小传" style="--d:0ms">
+            <div class="char-visual">
+              <img src="images/characters/baoyu.jpg" alt="贾宝玉工笔人物插画" loading="lazy">
+              <span class="char-index">壹</span>
+              <span class="char-label">怡红公子</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>贾宝玉</h3><span>怡红公子</span></div>
+              <p class="char-identity">贾政与王夫人次子 · 荣国府“宝二爷”</p>
+              <p class="char-personality">痴情、叛逆、体贴</p>
+              <p class="char-intro">衔通灵宝玉而生，自幼受贾母溺爱。他厌弃仕途经济，视女儿为天地间最清净之人，与黛玉互为知己。历经家族败落与情缘幻灭，最终披大红猩猩毡出家而去。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="daiyu" data-group="twelve" tabindex="0" role="button" aria-label="查看林黛玉人物小传" style="--d:80ms">
+            <div class="char-visual">
+              <img src="images/characters/daiyu.jpg" alt="林黛玉工笔人物插画" loading="lazy">
+              <span class="char-index">贰</span>
+              <span class="char-label">潇湘妃子</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>林黛玉</h3><span>潇湘妃子</span></div>
+              <p class="char-identity">林如海与贾敏之女 · 贾母外孙女</p>
+              <p class="char-personality">敏感、清高、诗才卓绝</p>
+              <p class="char-intro">因母亲早逝寄居荣国府，住潇湘馆。她心思细密，口角锋利，却以真心待宝玉。一首《葬花吟》写尽身世之悲，最终泪尽而逝，留下“木石前盟”的千古怅惘。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="baochai" data-group="twelve" tabindex="0" role="button" aria-label="查看薛宝钗人物小传" style="--d:160ms">
+            <div class="char-visual">
+              <img src="images/characters/baochai.jpg" alt="薛宝钗工笔人物插画" loading="lazy">
+              <span class="char-index">叁</span>
+              <span class="char-label">蘅芜君</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>薛宝钗</h3><span>蘅芜君</span></div>
+              <p class="char-identity">薛姨妈之女 · 金陵薛家</p>
+              <p class="char-personality">端庄、练达、含蓄</p>
+              <p class="char-intro">随母兄入京，住蘅芜苑。她博学多识，处事周全，恪守礼法，是贾府上下称许的“标准闺秀”。金锁与通灵玉相对，终成“金玉良缘”，却在宝玉出家后独守空闺。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="xifeng" data-group="jia" tabindex="0" role="button" aria-label="查看王熙凤人物小传" style="--d:0ms">
+            <div class="char-visual">
+              <img src="images/characters/xifeng.jpg" alt="王熙凤工笔人物插画" loading="lazy">
+              <span class="char-index">肆</span>
+              <span class="char-label">凤辣子</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>王熙凤</h3><span>凤辣子</span></div>
+              <p class="char-identity">贾琏之妻 · 王夫人内侄女</p>
+              <p class="char-personality">精明、泼辣、机变</p>
+              <p class="char-intro">荣国府当家奶奶，人称“琏二奶奶”。她口齿伶俐、杀伐决断，协理宁国府时威重令行；却也贪财弄权，机关算尽。贾府败落后“哭向金陵”，结局凄惶。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="jiamu" data-group="jia" tabindex="0" role="button" aria-label="查看贾母人物小传" style="--d:80ms">
+            <div class="char-visual">
+              <img src="images/characters/jiamu.jpg" alt="贾母工笔人物插画" loading="lazy">
+              <span class="char-index">伍</span>
+              <span class="char-label">史太君</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>贾母</h3><span>史太君</span></div>
+              <p class="char-identity">荣国府最高长辈 · 史侯家之女</p>
+              <p class="char-personality">慈爱、通透、有威仪</p>
+              <p class="char-intro">史太君是荣国府的定海神针。她疼宝玉、怜黛玉，也最懂人情世故；宴饮、听戏、赏月，处处显出百年望族的审美与气度。她一倒，贾府便真正散了。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="xiangyun" data-group="twelve" tabindex="0" role="button" aria-label="查看史湘云人物小传" style="--d:160ms">
+            <div class="char-visual">
+              <img src="images/characters/xiangyun.jpg" alt="史湘云工笔人物插画" loading="lazy">
+              <span class="char-index">陆</span>
+              <span class="char-label">枕霞旧友</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>史湘云</h3><span>枕霞旧友</span></div>
+              <p class="char-identity">保龄侯史家之女 · 贾母侄孙女</p>
+              <p class="char-personality">豪爽、娇憨、英气</p>
+              <p class="char-intro">自幼父母双亡，由叔婶抚养，却生得开朗洒脱。她爱穿男装，醉眠芍药裀，与黛玉凹晶馆联诗，一句“寒塘渡鹤影”清冷入骨。后嫁卫若兰，好景不长。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="miaoyu" data-group="twelve" tabindex="0" role="button" aria-label="查看妙玉人物小传" style="--d:0ms">
+            <div class="char-visual">
+              <img src="images/characters/miaoyu.jpg" alt="妙玉工笔人物插画" loading="lazy">
+              <span class="char-index">柒</span>
+              <span class="char-label">槛外人</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>妙玉</h3><span>槛外人</span></div>
+              <p class="char-identity">苏州人 · 栊翠庵带发修行</p>
+              <p class="char-personality">孤高、洁癖、通文墨</p>
+              <p class="char-intro">出身读书仕宦之家，自幼多病，带发修行。她才华出众、茶艺精绝，却性情孤傲，目无下尘。判词“欲洁何曾洁，云空未必空”，道尽她终陷泥淖的命运。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="tanchun" data-group="jia" tabindex="0" role="button" aria-label="查看贾探春人物小传" style="--d:80ms">
+            <div class="char-visual">
+              <img src="images/characters/tanchun.jpg" alt="贾探春工笔人物插画" loading="lazy">
+              <span class="char-index">捌</span>
+              <span class="char-label">蕉下客</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>贾探春</h3><span>蕉下客</span></div>
+              <p class="char-identity">贾政与赵姨娘之女 · 秋爽斋</p>
+              <p class="char-personality">精明、果敢、有抱负</p>
+              <p class="char-intro">三小姐探春才自精明志自高。她发起海棠诗社，理家时兴利除弊，怒斥抄检，显出不让须眉的见识。最终远嫁海疆，清明涕送，一梦遥隔千里。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="yingchun" data-group="jia" tabindex="0" role="button" aria-label="查看贾迎春人物小传" style="--d:160ms">
+            <div class="char-visual">
+              <img src="images/characters/yingchun.jpg" alt="贾迎春工笔人物插画" loading="lazy">
+              <span class="char-index">玖</span>
+              <span class="char-label">菱洲</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>贾迎春</h3><span>菱洲</span></div>
+              <p class="char-identity">贾赦之女 · 荣国府二小姐</p>
+              <p class="char-personality">温顺、懦弱、寡言</p>
+              <p class="char-intro">二小姐迎春性情懦弱，人称“二木头”。她爱读《太上感应篇》，遇事只知退让。父亲贾赦将她误嫁中山狼孙绍祖，不出一年便被折磨而死。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="xichun" data-group="jia" tabindex="0" role="button" aria-label="查看贾惜春人物小传" style="--d:0ms">
+            <div class="char-visual">
+              <img src="images/characters/xichun.jpg" alt="贾惜春工笔人物插画" loading="lazy">
+              <span class="char-index">拾</span>
+              <span class="char-label">藕榭</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>贾惜春</h3><span>藕榭</span></div>
+              <p class="char-identity">贾珍之妹 · 荣国府四小姐</p>
+              <p class="char-personality">冷情、早慧、善画</p>
+              <p class="char-intro">四小姐惜春善画，曾奉贾母之命绘《大观园图》。她看透宁国府的污浊，日渐冷心冷面，最终“勘破三春”，缁衣乞食，独卧青灯古佛旁。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="liwan" data-group="jia" tabindex="0" role="button" aria-label="查看李纨人物小传" style="--d:80ms">
+            <div class="char-visual">
+              <img src="images/characters/liwan.jpg" alt="李纨工笔人物插画" loading="lazy">
+              <span class="char-index">拾壹</span>
+              <span class="char-label">稻香老农</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>李纨</h3><span>稻香老农</span></div>
+              <p class="char-identity">贾珠之妻 · 贾兰之母</p>
+              <p class="char-personality">贞静、淡泊、守礼</p>
+              <p class="char-intro">青春丧偶，李纨守着儿子贾兰在稻香村度日，被形容为“槁木死灰”。她其实明理有识，海棠社中自任社长，最终母以子贵，却已耗尽一生。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+          <article class="char-card reveal" data-id="yuanchun" data-group="jia" tabindex="0" role="button" aria-label="查看贾元春人物小传" style="--d:160ms">
+            <div class="char-visual">
+              <img src="images/characters/yuanchun.jpg" alt="贾元春工笔人物插画" loading="lazy">
+              <span class="char-index">拾贰</span>
+              <span class="char-label">贤德妃</span>
+            </div>
+            <div class="char-body">
+              <div class="char-head"><h3>贾元春</h3><span>贤德妃</span></div>
+              <p class="char-identity">贾政长女 · 入宫封贤德妃</p>
+              <p class="char-personality">端庄、贤孝、深明大义</p>
+              <p class="char-intro">贾府大小姐元春入宫多年，一朝封妃，省亲大观园，烈火烹油、鲜花着锦。她却在亲人面前泣诉“送我到那不得见人的去处”，盛极而衰，终在深宫暴亡。</p>
+              <span class="char-more">展读小传 <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+        </div>
+        <p class="filter-empty" id="filterEmpty" hidden>这一类人物暂未收录，请切换筛选。</p>
+      </div>
+    </section>
+
+    <!-- 金陵十二钗专题 -->
+    <section class="twelve-section section--ink" id="twelve">
+      <div class="wrap">
+        <div class="section-head section-head--center reveal">
+          <span class="kicker">The Twelve Beauties of Jinling · 正册</span>
+          <h2 class="section-title">金陵十二钗</h2>
+          <p class="section-sub">“金陵十二钗正册”收十二位女子。判词是她们的命运谶语，也是曹雪芹最凝练的笔法。</p>
+        </div>
+        <div class="medal-grid">
+          <button class="medal reveal" type="button" data-id="daiyu" aria-label="查看林黛玉人物小传" style="--d:0ms">
+            <span class="medal-img"><img src="images/characters/daiyu.jpg" alt="林黛玉人物插画" loading="lazy"></span>
+            <span class="medal-no">01</span>
+            <strong>林黛玉</strong>
+            <em>堪怜咏絮才</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="baochai" aria-label="查看薛宝钗人物小传" style="--d:60ms">
+            <span class="medal-img"><img src="images/characters/baochai.jpg" alt="薛宝钗人物插画" loading="lazy"></span>
+            <span class="medal-no">02</span>
+            <strong>薛宝钗</strong>
+            <em>可叹停机德</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="yuanchun" aria-label="查看贾元春人物小传" style="--d:120ms">
+            <span class="medal-img"><img src="images/characters/yuanchun.jpg" alt="贾元春人物插画" loading="lazy"></span>
+            <span class="medal-no">03</span>
+            <strong>贾元春</strong>
+            <em>二十年来辨是非</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="tanchun" aria-label="查看贾探春人物小传" style="--d:180ms">
+            <span class="medal-img"><img src="images/characters/tanchun.jpg" alt="贾探春人物插画" loading="lazy"></span>
+            <span class="medal-no">04</span>
+            <strong>贾探春</strong>
+            <em>才自精明志自高</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="xiangyun" aria-label="查看史湘云人物小传" style="--d:240ms">
+            <span class="medal-img"><img src="images/characters/xiangyun.jpg" alt="史湘云人物插画" loading="lazy"></span>
+            <span class="medal-no">05</span>
+            <strong>史湘云</strong>
+            <em>富贵又何为</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="miaoyu" aria-label="查看妙玉人物小传" style="--d:300ms">
+            <span class="medal-img"><img src="images/characters/miaoyu.jpg" alt="妙玉人物插画" loading="lazy"></span>
+            <span class="medal-no">06</span>
+            <strong>妙玉</strong>
+            <em>欲洁何曾洁</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="yingchun" aria-label="查看贾迎春人物小传" style="--d:0ms">
+            <span class="medal-img"><img src="images/characters/yingchun.jpg" alt="贾迎春人物插画" loading="lazy"></span>
+            <span class="medal-no">07</span>
+            <strong>贾迎春</strong>
+            <em>子系中山狼</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="xichun" aria-label="查看贾惜春人物小传" style="--d:60ms">
+            <span class="medal-img"><img src="images/characters/xichun.jpg" alt="贾惜春人物插画" loading="lazy"></span>
+            <span class="medal-no">08</span>
+            <strong>贾惜春</strong>
+            <em>勘破三春景不长</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="xifeng" aria-label="查看王熙凤人物小传" style="--d:120ms">
+            <span class="medal-img"><img src="images/characters/xifeng.jpg" alt="王熙凤人物插画" loading="lazy"></span>
+            <span class="medal-no">09</span>
+            <strong>王熙凤</strong>
+            <em>凡鸟偏从末世来</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="qiaojie" aria-label="查看贾巧姐人物小传" style="--d:180ms">
+            <span class="medal-img"><img src="images/characters/qiaojie.jpg" alt="贾巧姐人物插画" loading="lazy"></span>
+            <span class="medal-no">10</span>
+            <strong>贾巧姐</strong>
+            <em>留余庆，忽遇恩人</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="liwan" aria-label="查看李纨人物小传" style="--d:240ms">
+            <span class="medal-img"><img src="images/characters/liwan.jpg" alt="李纨人物插画" loading="lazy"></span>
+            <span class="medal-no">11</span>
+            <strong>李纨</strong>
+            <em>桃李春风结子完</em>
+          </button>
+          <button class="medal reveal" type="button" data-id="qinke" aria-label="查看秦可卿人物小传" style="--d:300ms">
+            <span class="medal-img"><img src="images/characters/qinke.jpg" alt="秦可卿人物插画" loading="lazy"></span>
+            <span class="medal-no">12</span>
+            <strong>秦可卿</strong>
+            <em>情天情海幻情身</em>
+          </button>
+        </div>
+        <p class="twelve-note reveal">按《红楼梦》第五回“贾宝玉神游太虚境”正册名单排列 · 巧姐、秦可卿亦在册中</p>
+      </div>
+    </section>
+
+    <!-- 人物关系 -->
+    <section class="section relation-section" id="relations">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">Relationships · 关系</span>
+            <h2 class="section-title">一荣俱荣，一损俱损</h2>
+            <p class="section-sub">贾、史、王、薛四大家族彼此联姻，盘根错节。以宝玉为心，向外可见亲缘、情缘与知己之交。</p>
+          </div>
+          <p class="relation-hint">点击图中人名，可继续展读小传</p>
+        </div>
+        <div class="relation-chart reveal" id="relationChart">
+          <svg class="rel-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="50" y1="52" x2="50" y2="5" class="rel-line"></line><line x1="50" y1="52" x2="11" y2="25" class="rel-line rel-line--love"></line><line x1="50" y1="52" x2="89" y2="25" class="rel-line rel-line--love"></line><line x1="50" y1="52" x2="7" y2="62" class="rel-line"></line><line x1="50" y1="52" x2="22" y2="90" class="rel-line"></line><line x1="50" y1="52" x2="50" y2="97" class="rel-line"></line><line x1="50" y1="52" x2="78" y2="90" class="rel-line"></line><line x1="50" y1="52" x2="94" y2="62" class="rel-line"></line></svg>
+          <div class="rel-center" data-id="baoyu" role="button" tabindex="0" aria-label="查看贾宝玉人物小传">
+            <span class="rel-center-img"><img src="images/characters/baoyu.jpg" alt="贾宝玉"></span>
+            <strong>贾宝玉</strong>
+            <em>怡红公子 · 情不情</em>
+          </div>
+          
+          <button class="rel-node" type="button" data-id="jiamu" style="--x:50%;--y:5%">
+            <span class="rel-dot"></span>
+            <strong>贾母</strong>
+            <span>祖母</span>
+            <em>荣国府最高长辈</em>
+          </button>
+          <button class="rel-node" type="button" data-id="daiyu" style="--x:11%;--y:25%">
+            <span class="rel-dot"></span>
+            <strong>林黛玉</strong>
+            <span>知己</span>
+            <em>木石前盟</em>
+          </button>
+          <button class="rel-node" type="button" data-id="baochai" style="--x:89%;--y:25%">
+            <span class="rel-dot"></span>
+            <strong>薛宝钗</strong>
+            <span>妻</span>
+            <em>金玉良缘</em>
+          </button>
+          <button class="rel-node" type="button" data-id="xifeng" style="--x:7%;--y:62%">
+            <span class="rel-dot"></span>
+            <strong>王熙凤</strong>
+            <span>表姐</span>
+            <em>当家奶奶</em>
+          </button>
+          <button class="rel-node" type="button" data-id="tanchun" style="--x:22%;--y:90%">
+            <span class="rel-dot"></span>
+            <strong>贾探春</strong>
+            <span>兄妹</span>
+            <em>同父异母</em>
+          </button>
+          <button class="rel-node" type="button" data-id="xiangyun" style="--x:50%;--y:97%">
+            <span class="rel-dot"></span>
+            <strong>史湘云</strong>
+            <span>知己</span>
+            <em>豪爽诗友</em>
+          </button>
+          <button class="rel-node" type="button" data-id="miaoyu" style="--x:78%;--y:90%">
+            <span class="rel-dot"></span>
+            <strong>妙玉</strong>
+            <span>方外之交</span>
+            <em>栊翠庵</em>
+          </button>
+          <button class="rel-node" type="button" data-id="yuanchun" style="--x:94%;--y:62%">
+            <span class="rel-dot"></span>
+            <strong>贾元春</strong>
+            <span>长姐</span>
+            <em>入宫封妃</em>
+          </button>
+        </div>
+        <div class="relation-legend reveal">
+          <span><i class="dot dot--blood"></i>亲缘</span>
+          <span><i class="dot dot--love"></i>情缘</span>
+          <span><i class="dot dot--friend"></i>知己</span>
+          <span class="legend-note">四大家族：贾 · 史 · 王 · 薛</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 判词引语 -->
+    <section class="char-closing">
+      <div class="wrap reveal">
+        <span class="seal">群芳<br>有册</span>
+        <p>“千红一窟，万艳同杯。”</p>
+        <a class="btn btn-ink" href="poetry.html#panci">读十二钗判词</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <div class="footer-brand"><img src="images/logo.png" alt="大观红楼印章"><div><div class="footer-name">大观红楼</div><div class="footer-en">A Dream of Millennia</div></div></div>
+          <p class="footer-desc">一梦千年·红楼文化数字展馆。以数字媒介重访《红楼梦》的文学世界，让古典人物、园林、诗词与生活美学在当代重新被看见。</p>
+        </div>
+        <div><h3 class="footer-title">展馆导览</h3><ul class="footer-links"><li><a href="character.html">人物群像</a></li><li><a href="garden.html">梦游大观园</a></li><li><a href="poetry.html">红楼诗韵</a></li><li><a href="culture.html">雅俗风华</a></li><li><a href="experience.html">红楼雅集</a></li></ul></div>
+        <div><h3 class="footer-title">制作信息</h3><p class="footer-info">制作人员：<strong>张嘉翊</strong><br>学校：成都文理学院<br>专业：计算机科学与技术<br>课程：Web前端开发技术</p></div>
+        <div><h3 class="footer-title">联系与说明</h3><p class="footer-info">联系方式：<span class="footer-contact">18090752090</span><br>本网站为中国传统文化主题课程设计作品，主要用于古典文学文化传播与学习交流。</p></div>
+      </div>
+      <div class="footer-bottom"><p>© <span data-year>2026</span> 大观红楼 · 一梦千年　保留所有权利</p><p>网站部分视觉素材由 AI 辅助创作，原著文学内容以《红楼梦》为依据。</p></div>
+    </div>
+    <audio id="bgMusic" loop preload="none"><source src="audio/background.mp3" type="audio/mpeg">您的浏览器不支持音频播放。</audio>
+  </footer>
+
+  <button class="back-top" type="button" id="backTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <!-- 人物详情弹窗 -->
+  <div class="char-modal" id="charModal" role="dialog" aria-modal="true" aria-labelledby="modalName" aria-hidden="true">
+    <div class="char-modal-backdrop" data-modal-close></div>
+    <div class="char-modal-panel" role="document">
+      <button class="char-modal-close" type="button" data-modal-close aria-label="关闭人物小传">×</button>
+      <div class="modal-portrait">
+        <img id="modalImg" src="" alt="人物画像预览">
+        <span class="modal-seal" id="modalSeal"></span>
+        <span class="modal-index" id="modalIndex"></span>
+      </div>
+      <div class="modal-content">
+        <span class="kicker">Character Profile · 人物小传</span>
+        <h2 id="modalName"></h2>
+        <p class="modal-title" id="modalTitle"></p>
+        <dl class="modal-facts">
+          <div><dt>身份</dt><dd id="modalIdentity"></dd></div>
+          <div><dt>性情</dt><dd id="modalPersonality"></dd></div>
+          <div><dt>命运</dt><dd id="modalFate"></dd></div>
+        </dl>
+        <blockquote id="modalQuote"></blockquote>
+        <p class="modal-intro" id="modalIntro"></p>
+        <div class="modal-nav">
+          <button type="button" id="modalPrev">← 上一位</button>
+          <span id="modalCount"></span>
+          <button type="button" id="modalNext">下一位 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/character-data.js"></script>
+  <script src="js/character.js"></script>
+</body>
+</html>
